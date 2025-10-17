@@ -1,0 +1,89 @@
+<!--pages/index/index.wxml-->
+<view class="container">
+  <view class="header">
+    <view class="header-content">
+      <!-- 恢复左右布局 --
+      <view class="logo">
+        <text class="logo-icon">🏪</text>
+        <text class="logo-text">点评鸭</text>
+      </view>
+      <view class="user-avatar">
+        <text class="avatar-icon">></text>
+      </view>-->
+    </view>
+    
+    <view class="income-card">
+      <view class="income-label">今日总收入</view>
+      <view class="income-amount">￥{{todayIncome}}</view>
+      
+      <view class="stats">
+        <view class="stat-item">
+          <view class="stat-value">{{paymentCount}}</view>
+          <view class="stat-label">收款笔数</view>
+        </view>
+        <view class="stat-item">
+          <view class="stat-value">{{refundCount}}</view>
+          <view class="stat-label">退款笔数</view>
+        </view>
+      </view>
+    </view>
+  </view>
+  
+  <view class="content">
+    <view class="section-title">
+      <text class="section-icon">📋</text>
+      <text class="section-text">待办事项</text>
+    </view>
+    
+    <view class="todo-grid">
+      <view class="todo-item" bindtap="navigateToMall">
+        <view class="todo-icon">💰</view>
+        <view class="todo-label">收款记录</view>
+      </view>
+      
+      <view class="todo-item">
+        <view class="todo-icon">💳</view>
+        <view class="todo-label">资金管理</view>
+      </view>
+      
+      <view class="todo-item">
+        <view class="todo-icon">🔐</view>
+        <view class="todo-label">授权管理</view>
+      </view>
+      
+      <view class="todo-item">
+        <view class="todo-icon">👥</view>
+        <view class="todo-label">员工管理</view>
+      </view>
+      
+      <view class="todo-item">
+        <view class="todo-icon">🛡️</view>
+        <view class="todo-label">安全中心</view>
+      </view>
+      
+      <view class="todo-item">
+        <view class="todo-icon">⚠️</view>
+        <view class="todo-label">业务受限处理</view>
+      </view>
+      
+      <view class="todo-item">
+        <view class="todo-icon">🚨</view>
+        <view class="todo-label">风险处理</view>
+      </view>
+      
+      <view class="todo-item">
+        <view class="todo-icon">💬</view>
+        <view class="todo-label">消费者投诉</view>
+      </view>
+      
+      <view class="todo-item">
+        <view class="todo-icon">🔧</view>
+        <view class="todo-label">支付即服务</view>
+      </view>
+    </view>
+  </view>
+  
+  <view class="footer">
+    <text class="footer-text">微信支付 © 2025 商家助手</text>
+  </view>
+</view>

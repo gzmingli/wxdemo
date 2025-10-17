@@ -1,0 +1,248 @@
+/* pages/index/index.wxss */
+page {
+  background-color: #f8f8f8;
+}
+
+.container {
+  display: block;
+  width: 100%;
+  min-height: 100vh;
+  background-color: #f8f8f8;
+}
+
+.header {
+  background-color: white;
+  color: black;
+  padding: 30rpx;
+  position: relative;
+  border-bottom: 1rpx solid #f0f0f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.title {
+  font-size: 36rpx;
+  font-weight: normal;
+  text-align: center;
+}
+
+.back-btn {
+  position: absolute;
+  left: 30rpx;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.back-icon {
+  font-size: 48rpx;
+  color: black;
+}
+
+.notification {
+  background-color: white;
+  padding: 20rpx;
+  font-size: 28rpx;
+  color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 55rpx;
+  margin-bottom: 40rpx;
+  border-radius: 16rpx;
+  margin-left: 20rpx;
+  margin-right: 20rpx;
+}
+.notification-text {
+  font-size: 28rpx;
+  color: #000;
+  text-indent: 15rpx; /* 添加一个字符的缩进，使用字体大小作为缩进值 */
+}
+.notification-arrow {
+  color: #ccc;
+  font-size: 55rpx;
+}
+
+.record-list {
+  padding: 0 20rpx;
+  display: block;
+}
+
+.date-section {
+  margin-top: 30rpx;
+  display: block;
+}
+
+.date-title {
+  font-size: 28rpx;
+  color: #999;
+  padding: 0rpx 0 10rpx 20rpx;
+  display: block;
+}
+
+.record-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 32rpx;
+  padding-bottom: 45rpx;
+  padding-left: 30rpx; /* 单独设置左右边距 */
+  padding-right: 20rpx;
+  background-color: white;
+  border-radius: 16rpx;
+  margin-bottom: 20rpx;
+  box-shadow: 0 2rpx 6rpx rgba(0, 0, 0, 0.05);
+}
+/*
+.record-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 26rpx 26rpx;
+  background-color: white;
+  border-radius: 16rpx;
+  margin-bottom: 20rpx;
+  box-shadow: 0 2rpx 6rpx rgba(0, 0, 0, 0.05);
+}*/
+
+.record-left {
+  flex: 2;
+  display: block;
+}
+
+
+.record-amount {
+  font-size: 60rpx;
+  font-weight: normal; /* 将 bold 改为 normal这样就只会修改金额字体的粗细，其他所有样式保持不变。金额字体将不再显示为粗体，而是正常的字体粗细 */
+  color: #000;
+  margin-bottom: 16rpx;
+  display: block;
+}
+/*
+.record-amount {
+  font-size: 60rpx;
+  font-weight: bold;
+  color: #000;
+  margin-bottom: 16rpx;
+  display: block;
+}*/
+
+.record-detail {
+  font-size: 28rpx;
+  color: #666;
+  display: block;
+}
+
+.no-transaction {
+  color: #666;
+}
+
+.settlement-complete {
+  color: #666;
+}
+
+.record-right {
+  display: flex;
+  align-items: center;
+  color: #666;
+  font-size: 28rpx;
+}
+
+.status-arrow {
+  margin-left: 15rpx;
+  color: #ccc;
+  font-size: 55rpx;
+  position: relative; /* 添加相对定位 */
+  top: -1rpx; /* 微调箭头位置，使其与文字水平对齐 */
+}
+/* 提示信息样式 */
+.info-tip {
+  background-color: #f8f8f8;
+  padding: 30px 30rpx; /* 上下20px，左右30rpx */
+  margin: 5rpx 5rpx;
+  text-align: center; /* 居中显示 */
+}
+
+.tip-line {
+  font-size: 28rpx; /* 字体大小20px */
+  color: #999;
+  line-height: 1.5;
+}
+
+.website-line {
+  font-size: 28rpx; /* 字体大小20px */
+  color: #999; /* 灰色字体 */
+  text-align: center; /* 居中显示 */
+  line-height: 1.5;
+}
+
+.add-record-section {
+  padding: 30rpx;
+  border-top: 1rpx solid #f0f0f0;
+  margin-top: 40rpx;
+  background-color: white;
+  margin-left: 20rpx;
+  margin-right: 20rpx;
+  border-radius: 16rpx;
+  display: block;
+}
+
+.section-title {
+  font-size: 28rpx;
+  color: #999;
+  margin-bottom: 20rpx;
+  display: block;
+}
+
+.input-group {
+  display: flex;
+  margin-bottom: 20rpx;
+}
+
+.date-picker {
+  flex: 1.5; /* 修改：从1增加到2，使日期选择器更宽 */
+  margin-right: 20rpx;
+}
+
+.date-input {
+  padding: 20rpx;
+  border: 1rpx solid #ddd;
+  border-radius: 10rpx;
+  text-align: left;
+}
+
+.amount-input {
+  flex: 1.5; /* 修改：从2减少到1.5，使金额输入框相对短一些 */
+  padding: 20rpx;
+  border: 1rpx solid #ddd;
+  border-radius: 10rpx;
+  text-align: left;
+}
+
+.btn {
+  background-color: #07C160;
+  color: white;
+  border: none;
+  padding: 24rpx;
+  border-radius: 10rpx;
+  width: 100%;
+  font-size: 32rpx;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 80rpx 0;
+  color: #999;
+  display: block;
+}
+
+.empty-icon {
+  font-size: 100rpx;
+  margin-bottom: 30rpx;
+  display: block;
+}
+
+.empty-text {
+  font-size: 28rpx;
+  display: block;
+}

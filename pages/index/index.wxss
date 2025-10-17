@@ -1,0 +1,158 @@
+/* pages/index/index.wxss */
+.container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  width: 100%; /* 添加宽度100% */
+}
+
+.header {
+  background: #44af3d; /* 微信绿色背景 */
+  color: white;
+  padding: 40rpx 30rpx;
+  border-radius: 0 0 40rpx 40rpx;
+  width: 100%; /* 确保header也是100%宽度 */
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between; /* 左右布局 */
+  align-items: center;
+  margin-bottom: 30rpx;
+}
+
+/* 左对齐的logo样式 */
+.logo {
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+  font-size: 36rpx;
+}
+
+.logo-icon {
+  margin-right: 15rpx;
+  font-size: 40rpx;
+}
+
+.user-avatar {
+  width: 70rpx;
+  height: 70rpx;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar-icon {
+  font-size: 36rpx;
+}
+
+
+
+.income-label {
+  font-size: 28rpx;
+  opacity: 0.9;
+  margin-bottom: 10rpx;
+  text-align: center; /* 居中显示 */
+}
+
+.income-amount {
+  font-size: 56rpx;
+  font-weight: bold;
+  margin-bottom: 30rpx;
+  text-align: center; /* 居中显示 */
+}
+
+.stats {
+  display: flex;
+  justify-content: center;
+  margin-top: 20rpx;
+  gap: 100rpx; /* 增加间距到100rpx */
+}
+
+.stat-item {
+  text-align: center;
+  /* 如果需要进一步增加间距，可以添加内边距 */
+  /* padding: 0 20rpx; */
+}
+
+.stat-value {
+  font-size: 36rpx;
+  font-weight: bold;
+  text-align: center; /* 居中显示 */
+}
+
+.stat-label {
+  font-size: 24rpx;
+  opacity: 0.8;
+  margin-top: 10rpx;
+  text-align: center; /* 居中显示 */
+}
+
+.content {
+  flex: 1;
+  padding: 30rpx;
+  overflow-y: auto;
+  width: 100%; /* 确保内容区域也是100%宽度 */
+  box-sizing: border-box; /* 确保内边距不影响总宽度 */
+}
+
+.section-title {
+  font-size: 32rpx;
+  font-weight: bold;
+  margin-bottom: 30rpx;
+  display: flex;
+  align-items: center;
+}
+
+.section-icon {
+  margin-right: 15rpx;
+  font-size: 36rpx;
+}
+
+.todo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30rpx;
+  margin-bottom: 60rpx;
+  width: 100%; /* 确保网格也是100%宽度 */
+}
+
+.todo-item {
+  background-color: #fff;
+  border-radius: 20rpx;
+  padding: 30rpx 20rpx;
+  text-align: center;
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  border: 2rpx solid #f0f0f0;
+  width: 100%; /* 确保每个待办项也是100%宽度 */
+  box-sizing: border-box; /* 确保内边距不影响总宽度 */
+}
+
+.todo-item:active {
+  transform: translateY(-6rpx);
+  box-shadow: 0 8rpx 24rpx rgba(0, 0, 0, 0.1);
+  border-color: #07C160;
+}
+
+.todo-icon {
+  font-size: 48rpx;
+  margin-bottom: 15rpx;
+}
+
+.todo-label {
+  font-size: 28rpx;
+}
+
+.footer {
+  padding: 30rpx;
+  text-align: center;
+  color: #888;
+  font-size: 24rpx;
+  border-top: 2rpx solid #f0f0f0;
+  margin-top: 20rpx;
+  width: 100%; /* 确保页脚也是100%宽度 */
+  box-sizing: border-box; /* 确保内边距不影响总宽度 */
+}
